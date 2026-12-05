@@ -29,7 +29,7 @@ class Dll:
             self.head=newnode
         else:
             cur=self.head
-            while(cur!=None):
+            while(cur.next!=None):
                 cur=cur.next
             cur.next=newnode
             newnode.prev=cur 
